@@ -111,7 +111,7 @@ struct SessionSetupView: View {
                 SafetyGateView(onAccept: { showSafety = false })
             }
         }
-        .navigationViewStyle(.stackNavigationViewStyle())
+        .navigationViewStyle(.stack)
     }
 }
 
